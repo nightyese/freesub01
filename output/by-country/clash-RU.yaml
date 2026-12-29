@@ -12,13 +12,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
-  server: 130.49.189.158
-  port: 43558
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
-- name: 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
   server: 136.176.124.8
   port: 1270
   udp: true
@@ -29,8 +22,15 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
+  server: 130.49.189.158
+  port: 43558
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
 - name: 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
-  server: cdn.dobrotogether.fun
+  server: 91.215.42.128
   port: 443
   udp: true
   type: vless
@@ -44,21 +44,6 @@ proxies:
     path: /session-ws
     headers:
       Host: cdn.dobrotogether.fun
-- name: 🇷🇺 俄罗斯 (Russia) 05 - xiaohe
-  server: 95.129.236.121
-  port: 443
-  udp: true
-  type: vless
-  uuid: 3825dcb0-bc7e-4c8a-832e-b6d74c98e219
-  tls: true
-  servername: hub.victoriamet.net
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /gateway/v1/ws/0b9a45f442be0384dc7d896585f0f588
-    headers:
-      Host: hub.victoriamet.net
 proxy-groups:
 - name: PROXIES
   type: select
@@ -68,7 +53,6 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
-  - 🇷🇺 俄罗斯 (Russia) 05 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -78,6 +62,5 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
-  - 🇷🇺 俄罗斯 (Russia) 05 - xiaohe
 rules:
 - MATCH,PROXIES
