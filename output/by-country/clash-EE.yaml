@@ -31,7 +31,7 @@ proxies:
   tls: true
   servername: speedtestmark.com
   skip-cert-verify: false
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /vless-ws
